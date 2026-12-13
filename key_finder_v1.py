@@ -1,4 +1,3 @@
-# pylint: disable=E0401
 import os
 import sys
 import json
