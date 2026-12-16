@@ -1,0 +1,2 @@
+chmod +x setup_env.sh
+source setup_env.sh
