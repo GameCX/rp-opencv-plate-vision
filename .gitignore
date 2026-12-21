@@ -1,0 +1,48 @@
+# --- Python байткод и кэши ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# --- Виртуальные окружения ---
+.venv/
+venv/
+ENV/
+env/
+
+# --- Сборка пакетов (setuptools / pip install -e .) ---
+build/
+dist/
+*.egg-info/
+*.egg
+.eggs/
+
+# --- Тесты и профилировщики ---
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# --- Numba JIT-кэш (@njit(cache=True)) ---
+*.nbc
+*.nbi
+
+# --- Веса нейросетей и тяжёлые локальные датасеты ---
+# Если позже решите версионировать модели, используйте Git LFS или отдельное хранилище
+*.pt
+*.pth
+*.onnx
+*.engine
+*.trt
+datasets/
+runs/
+debug_output/
+
+# --- IDE и ОС ---
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
